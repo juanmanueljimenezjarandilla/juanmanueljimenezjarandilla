@@ -1,6 +1,6 @@
 # Juan Manuel Jiménez Jarandilla, CFA
 
-**Risk Manager** at ICBC (Europe) S.A., Spain Branch — Madrid, Spain
+**Risk Manager** at ICBC (Europe) S.A., Spain Branch — Madrid, Spain<br>
 **Risk Manager** en ICBC (Europe) S.A., Sucursal en España — Madrid
 
 [![Web](https://img.shields.io/badge/Web-juanmanueljimenezjarandilla.github.io-0e2338?style=flat-square)](https://juanmanueljimenezjarandilla.github.io/)
@@ -8,7 +8,7 @@
 
 ---
 
-### 🇬🇧 About
+### About — English
 
 I am a **CFA Charterholder** working in the second line of defence of an international
 banking group, with a central role in the day-to-day management of **market**, **credit**,
@@ -23,7 +23,7 @@ capital and liquidity frameworks (ILAAP), methodologies aligned with **Basel** a
 risk model review and benchmark (IBOR) transition. I started my career at **Banco Santander**
 in syndicated loan operations.
 
-### 🇪🇸 Sobre mí
+### Sobre mí — Español
 
 Soy **CFA Charterholder** y trabajo en la segunda línea de defensa de un grupo bancario
 internacional, con un papel central en la gestión diaria de los riesgos de **mercado**,
